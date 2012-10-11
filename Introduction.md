@@ -123,7 +123,7 @@ Ubuntu Precise Pangolin x64|ppa:yandex-opensource/cocaine-dev|
 ### <a id="using"/> **Projects using Cocaine**
 
 * [Yandex.Browser](http://browser.yandex.com)
-* Yandex.Passport 
+* [Yandex.Passport](https://passport.yandex.com)
 * Internal infrastructure of Yandex
 
 ### <a id="developers"/> **Developers**
@@ -138,6 +138,6 @@ Anton Kortunov toshik@yandex-team.ru - cocaine-fastcgi-proxy.
 
 Vladimir Shakhov vshakhov@yandex-team.ru - cocaine-framework-java.
 
-Mail all comments and suggestions about cloud platform Cocaine documentation to ringmybell@yandex-team.ru
+Mail all comments and suggestions about Cocaine cloud platform documentation to ringmybell@yandex-team.ru
 
 Thank you!
