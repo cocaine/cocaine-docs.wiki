@@ -174,7 +174,7 @@ The configuration file is required to create a dealer_t object. This is a plain 
 
 This is description for each sections of the configuration file:
 
-* **simple variables**
+* **Simple variables**
 
   * version (mandatory variable) — version of the configuration file;
   * use_persistense (not mandatory variable) — activation flag of the  persistent queue (default - false). 
