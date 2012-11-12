@@ -14,7 +14,7 @@
 
 The cloud consists of one or more independent nodes with installed Cocaine (Cocained) server on each of them. Access to cloud is carried out with the help of the client library (Cocaine Dealer).
 
-![Cocaine architecture](https://raw.github.com/cocaine/cocaine-docs-ru/master/cox.jpg)
+![Cocaine architecture](https://raw.github.com/cocaine/cocaine-docs-ru/master/cocaine.png)
 
 ## <a id="general-cocained"/> Cocained
 
