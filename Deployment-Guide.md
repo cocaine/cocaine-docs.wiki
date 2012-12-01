@@ -57,10 +57,10 @@ We recommend using [Homebrew](http://mxcl.github.com/homebrew/) to ease the inst
 
 ```sh
 $ brew install pkg-config
-brew install boost cmake zeromq msgpack libev libtool
+$ brew install boost cmake zeromq msgpack libev libtool
 ```
 
-You can get header files for the libarchive library from the [Apple Opensource](http://opensource.apple.com/source/libarchive/libarchive-25.1/) site.
+You can get header files for the libarchive library from the [Apple Opensource](http://opensource.apple.com/source/libarchive/libarchive-25.1) site.
 
 In order to build the MongoDB C++ Drivers, you'll also need the [SCons](http://www.scons.org/) build system:
 
