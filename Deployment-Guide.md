@@ -45,9 +45,9 @@ If you need to extend the functionality of the Cocained for specific tasks you c
 Most of the dependencies can be pulled in with a single command:
 
 ```sh
-$ sudo apt-get install cmake libboost-thread-dev libboost-filesystem-dev libboost-program-options-dev \
-libzmq-dev libmsgpack-dev libev-dev libltdl-dev 
-```
+$ sudo apt-get install build-essential cmake libboost-thread-dev libboost-filesystem-dev \
+libboost-program-options-dev libzmq-dev libmsgpack-dev libev-dev libltdl-dev libssl-dev \
+uuid-dev libarchive-dev libssl-dev```
 
 MongoDB C++ Driver is not included in the default repositories for Ubuntu or Debian, so you have to manually build and install it. There're instructions in place at the [MongoDB Website](http://www.mongodb.org/pages/viewpage.action?pageId=133409) on that matter.
 
@@ -57,8 +57,10 @@ We recommend using [Homebrew](http://mxcl.github.com/homebrew/) to ease the inst
 
 ```sh
 $ brew install pkg-config
-$ brew install boost cmake libev msgpack v8 zeromq
+brew install boost cmake zeromq msgpack libev libtool
 ```
+
+You can get header files for the libarchive library from the [Apple Opensource](http://opensource.apple.com/source/libarchive/libarchive-25.1/) site.
 
 In order to build the MongoDB C++ Drivers, you'll also need the [SCons](http://www.scons.org/) build system:
 
