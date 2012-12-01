@@ -47,7 +47,8 @@ Most of the dependencies can be pulled in with a single command:
 ```sh
 $ sudo apt-get install build-essential cmake libboost-thread-dev libboost-filesystem-dev \
 libboost-program-options-dev libzmq-dev libmsgpack-dev libev-dev libltdl-dev libssl-dev \
-uuid-dev libarchive-dev libssl-dev```
+uuid-dev libarchive-dev libssl-dev
+```
 
 MongoDB C++ Driver is not included in the default repositories for Ubuntu or Debian, so you have to manually build and install it. There're instructions in place at the [MongoDB Website](http://www.mongodb.org/pages/viewpage.action?pageId=133409) on that matter.
 
